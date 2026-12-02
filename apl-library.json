@@ -1,0 +1,18 @@
+{
+  "name": "pyexcel",
+  "version": "1.0.0",
+  "title": "مكتبة pyexcel للغة APL",
+  "description": "جداول إكسل. كلمات عربية للغة APL تلف حزمة pyexcel.",
+  "entry": "pyexcel_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyexcel"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyexcel"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyexcel"
+}
